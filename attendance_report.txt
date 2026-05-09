@@ -1,0 +1,506 @@
+===== AttendX Attendance Report =====
+
+Roll No : 23261A6613
+Name : GINJUPALLI TANISHKA
+Branch : CSM
+Present Classes : 34
+Total Classes : 50
+Attendance : 68%
+--------------------------------
+Roll No : 23261A6627
+Name : MEKALA SHASHANK
+Branch : CSM
+Present Classes : 36
+Total Classes : 50
+Attendance : 72%
+--------------------------------
+Roll No : 24261A6601
+Name : ABBARABOINA NIKHIL
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6602
+Name : ADAPA TANISH
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6603
+Name : AJAY BHANU LOKESH NEKKANTI
+Branch : CSM
+Present Classes : 34
+Total Classes : 50
+Attendance : 68%
+--------------------------------
+Roll No : 24261A6604
+Name : ALLULA VIGNAN TEJA
+Branch : CSM
+Present Classes : 45
+Total Classes : 50
+Attendance : 90%
+--------------------------------
+Roll No : 24261A6605
+Name : AVUSULA LAXMI PRASANNA
+Branch : CSM
+Present Classes : 37
+Total Classes : 50
+Attendance : 74%
+--------------------------------
+Roll No : 24261A6606
+Name : BAKKERA GANESH
+Branch : CSM
+Present Classes : 37
+Total Classes : 50
+Attendance : 74%
+--------------------------------
+Roll No : 24261A6607
+Name : BHAMIDI SAI UDAY
+Branch : CSM
+Present Classes : 43
+Total Classes : 50
+Attendance : 86%
+--------------------------------
+Roll No : 24261A6608
+Name : C R MANOJ KUMAR
+Branch : CSM
+Present Classes : 34
+Total Classes : 50
+Attendance : 68%
+--------------------------------
+Roll No : 24261A6609
+Name : CHIDIMILLA RANADHEER
+Branch : CSM
+Present Classes : 37
+Total Classes : 50
+Attendance : 74%
+--------------------------------
+Roll No : 24261A6610
+Name : CHINTHAKINDI ANIRUDH
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6611
+Name : CHIRRA VARUN KUMAR
+Branch : CSM
+Present Classes : 38
+Total Classes : 50
+Attendance : 76%
+--------------------------------
+Roll No : 24261A6612
+Name : CHIVUKULA VENKATA SESHA SAI GANESH
+Branch : CSM
+Present Classes : 35
+Total Classes : 50
+Attendance : 70%
+--------------------------------
+Roll No : 24261A6613
+Name : DEVU TEJA
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6614
+Name : DHARMIK KARRA
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6615
+Name : DUKKIPATI HEMANTH
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6616
+Name : ELESWARAPU YASHWANTT
+Branch : CSM
+Present Classes : 44
+Total Classes : 50
+Attendance : 88%
+--------------------------------
+Roll No : 24261A6617
+Name : GADARLA PRADHIKSHA
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6618
+Name : GADDAM RAHUL
+Branch : CSM
+Present Classes : 37
+Total Classes : 50
+Attendance : 74%
+--------------------------------
+Roll No : 24261A6619
+Name : GOPULARAM RITHISH
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6620
+Name : GORLA RONIBABU
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6621
+Name : HARSHIL
+Branch : CSM
+Present Classes : 41
+Total Classes : 50
+Attendance : 82%
+--------------------------------
+Roll No : 24261A6622
+Name : JANGA DHANUNJAYA PRAKASH REDDY
+Branch : CSM
+Present Classes : 44
+Total Classes : 50
+Attendance : 88%
+--------------------------------
+Roll No : 24261A6623
+Name : JOVITHA SANAMPUDI
+Branch : CSM
+Present Classes : 42
+Total Classes : 50
+Attendance : 84%
+--------------------------------
+Roll No : 24261A6624
+Name : K VAISHNIKA RATHOD
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6625
+Name : KANAMUKKALA SUHAIL
+Branch : CSM
+Present Classes : 42
+Total Classes : 50
+Attendance : 84%
+--------------------------------
+Roll No : 24261A6626
+Name : KASALA SHIVA SHANKAR REDDY
+Branch : CSM
+Present Classes : 43
+Total Classes : 50
+Attendance : 86%
+--------------------------------
+Roll No : 24261A6627
+Name : KATARI MUKTESH
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6628
+Name : KEMMASARAM RAHUL
+Branch : CSM
+Present Classes : 44
+Total Classes : 50
+Attendance : 88%
+--------------------------------
+Roll No : 24261A6629
+Name : KETHAVATH AKSHAY
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6630
+Name : KOLTHURU SHARANYA
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6631
+Name : KOMMIDI RAJEEV REDDY
+Branch : CSM
+Present Classes : 41
+Total Classes : 50
+Attendance : 82%
+--------------------------------
+Roll No : 24261A6632
+Name : KUNDENA SAI JATIN
+Branch : CSM
+Present Classes : 37
+Total Classes : 50
+Attendance : 74%
+--------------------------------
+Roll No : 24261A6633
+Name : KUNDETI MONASRI
+Branch : CSM
+Present Classes : 42
+Total Classes : 50
+Attendance : 84%
+--------------------------------
+Roll No : 24261A6634
+Name : MALKEDI NANDINI
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6635
+Name : MANASWINI PANCHAGNULA V S
+Branch : CSM
+Present Classes : 37
+Total Classes : 50
+Attendance : 74%
+--------------------------------
+Roll No : 24261A6636
+Name : MANDA MANSI
+Branch : CSM
+Present Classes : 38
+Total Classes : 50
+Attendance : 76%
+--------------------------------
+Roll No : 24261A6637
+Name : MANDALI MOUNIKA
+Branch : CSM
+Present Classes : 38
+Total Classes : 50
+Attendance : 76%
+--------------------------------
+Roll No : 24261A6638
+Name : MOHAMMED SAFWAN ALI
+Branch : CSM
+Present Classes : 33
+Total Classes : 50
+Attendance : 66%
+--------------------------------
+Roll No : 24261A6639
+Name : MOULUKAPURI GAYATHRI
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6640
+Name : MULLEY SPANDANA
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6641
+Name : MUNDRATHI LAXMI PRANEETH
+Branch : CSM
+Present Classes : 41
+Total Classes : 50
+Attendance : 82%
+--------------------------------
+Roll No : 24261A6642
+Name : NAM NANDAKUMAR REDDY
+Branch : CSM
+Present Classes : 33
+Total Classes : 50
+Attendance : 66%
+--------------------------------
+Roll No : 24261A6643
+Name : NEKKALAPU SAI NISHANTH
+Branch : CSM
+Present Classes : 41
+Total Classes : 50
+Attendance : 82%
+--------------------------------
+Roll No : 24261A6644
+Name : ODURI SRIVALLI
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6645
+Name : ORUGANTI SANIA MARY
+Branch : CSM
+Present Classes : 41
+Total Classes : 50
+Attendance : 82%
+--------------------------------
+Roll No : 24261A6646
+Name : P SARAYU
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6647
+Name : PADURU SAINIKHILESH REDDY
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6648
+Name : PATLOLLA ANNAPURNA
+Branch : CSM
+Present Classes : 38
+Total Classes : 50
+Attendance : 76%
+--------------------------------
+Roll No : 24261A6649
+Name : POLI SAI PUNEETH
+Branch : CSM
+Present Classes : 43
+Total Classes : 50
+Attendance : 86%
+--------------------------------
+Roll No : 24261A6650
+Name : POSHETTIWAR VIKAS
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6651
+Name : PUNNA ANAND KUMAR
+Branch : CSM
+Present Classes : 42
+Total Classes : 50
+Attendance : 84%
+--------------------------------
+Roll No : 24261A6652
+Name : RAGHAD MOHAMMED ABDUL RASHEED
+Branch : CSM
+Present Classes : 38
+Total Classes : 50
+Attendance : 76%
+--------------------------------
+Roll No : 24261A6653
+Name : RASHEDA RAFAT
+Branch : CSM
+Present Classes : 38
+Total Classes : 50
+Attendance : 76%
+--------------------------------
+Roll No : 24261A6654
+Name : RATNAVATH PREM KIRAN
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6655
+Name : RAYAGIRI KANTHI SENA
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 24261A6656
+Name : RODDA RISHITH
+Branch : CSM
+Present Classes : 41
+Total Classes : 50
+Attendance : 82%
+--------------------------------
+Roll No : 24261A6657
+Name : SANGUMOLA TEJASWINI
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6658
+Name : SHAIK MOHAMMAD YASHISH
+Branch : CSM
+Present Classes : 38
+Total Classes : 50
+Attendance : 76%
+--------------------------------
+Roll No : 24261A6659
+Name : SHAIK SANIYA MEERZA
+Branch : CSM
+Present Classes : 37
+Total Classes : 50
+Attendance : 74%
+--------------------------------
+Roll No : 24261A6660
+Name : SHEELAM RITHVIK KUMAR
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 24261A6661
+Name : SYED MUZAFFAR RAHAMAN
+Branch : CSM
+Present Classes : 37
+Total Classes : 50
+Attendance : 74%
+--------------------------------
+Roll No : 24261A6662
+Name : THULLURI KARTHIKEYA NARAYANA
+Branch : CSM
+Present Classes : 42
+Total Classes : 50
+Attendance : 84%
+--------------------------------
+Roll No : 24261A6663
+Name : VARSHITA PALLAPOTHU
+Branch : CSM
+Present Classes : 43
+Total Classes : 50
+Attendance : 86%
+--------------------------------
+Roll No : 24261A6664
+Name : YERAVELLI SANJANA SHEETAL
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 25265A6601
+Name : BATHULA SRIJA
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
+Roll No : 25265A6602
+Name : CHANDA VAMSHI
+Branch : CSM
+Present Classes : 39
+Total Classes : 50
+Attendance : 78%
+--------------------------------
+Roll No : 25265A6603
+Name : MADDI HEMANTH KUMAR
+Branch : CSM
+Present Classes : 41
+Total Classes : 50
+Attendance : 82%
+--------------------------------
+Roll No : 25265A6604
+Name : MALIPATEL PRIYANKA
+Branch : CSM
+Present Classes : 43
+Total Classes : 50
+Attendance : 86%
+--------------------------------
+Roll No : 25265A6605
+Name : MEGHAWAT RAHUL
+Branch : CSM
+Present Classes : 38
+Total Classes : 50
+Attendance : 76%
+--------------------------------
+Roll No : 25265A6606
+Name : UMME AYMAN
+Branch : CSM
+Present Classes : 40
+Total Classes : 50
+Attendance : 80%
+--------------------------------
